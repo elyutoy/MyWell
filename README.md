@@ -2,7 +2,7 @@
 
 MyWell — настольный кабинет для чтения и исследования Библии. Откройте стих, сопоставьте переводы и приложите отрывок к вопросу об оригинале или контексте. Беседа и собственные наблюдения сохраняются на вашем Mac рядом с местом Писания.
 
-**[Скачать MyWell 1.1 для Mac с чипом Apple](https://github.com/elyutoy/MyWell/releases/download/v1.1/MyWell-1.1-macOS-arm64.zip)** · [Руководство](docs/GUIDE.md) · [Видеоруководство, 4:19 · MP4](https://github.com/elyutoy/MyWell/releases/download/v1.1/MyWell-1.1-guide-ru.mp4)
+**[Скачать MyWell 1.1 для Mac с чипом Apple](https://github.com/elyutoy/MyWell/releases/download/v1.1/MyWell-1.1-macOS-arm64.zip)** · [Руководство](docs/GUIDE.md) · [Видеоруководство, 4:41 · MP4](https://github.com/elyutoy/MyWell/releases/download/v1.1/MyWell-1.1-guide-ru.mp4)
 
 ![MyWell 1.1 — сравнение текста Ин 3:3 в стартовом комплекте](media/mywell.png)
 
